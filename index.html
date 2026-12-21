@@ -131,7 +131,6 @@ footer{text-align:center;margin:28px 0 0;font:500 12px/1.5 var(--texte);color:#b
       <path d="M20 28v-8a12 12 0 0 1 24 0v8" fill="none" stroke="#ecba52" stroke-width="6" stroke-linecap="round"/>
       <rect x="12" y="27" width="40" height="30" rx="7" fill="url(#go)" stroke="#3a1834" stroke-width="3"/>
       <circle cx="32" cy="40" r="4" fill="#3a1834"/><rect x="30" y="41" width="4" height="9" rx="2" fill="#3a1834"/></svg>
-    <p class="etape">Étape 1 sur 2 · le code</p>
     <h1>Ce jeu est <span class="or">verrouillé</span></h1>
     <p class="consigne">Quatre chiffres dorés se cachent sur la couverture, chacun sur un souvenir de voyage.
       Remets-les <em>dans l'ordre où vous les avez vécus</em>.</p>
@@ -147,25 +146,6 @@ footer{text-align:center;margin:28px 0 0;font:500 12px/1.5 var(--texte);color:#b
     <p class="message" id="msgCode" role="status" aria-live="polite"></p>
     <button class="lien-discret" id="btnIndice1" type="button">Un indice ?</button>
     <div class="indices" id="indices1"></div>
-  </section>
-
-  <!-- ============ ÉTAPE 2 : la question ============ -->
-  <section class="carte cache" id="etape2">
-    <svg class="cadenas" viewBox="0 0 64 64" aria-hidden="true">
-      <path d="M20 28v-8a12 12 0 0 1 24 0v8" fill="none" stroke="#ecba52" stroke-width="6" stroke-linecap="round"/>
-      <rect x="12" y="27" width="40" height="30" rx="7" fill="url(#go)" stroke="#3a1834" stroke-width="3"/>
-      <path d="M24 42l6 6 11-12" fill="none" stroke="#3a1834" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <p class="etape">Étape 2 sur 2 · la question</p>
-    <h1>Code <span class="or">accepté</span></h1>
-    <p class="consigne">Une dernière vérification, pour être sûr que c'est bien toi.</p>
-    <p class="question" id="question"></p>
-    <form id="formReponse" autocomplete="off">
-      <input class="reponse" id="reponse" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Ta réponse" placeholder="Ta réponse">
-      <button class="bouton" id="btnReponse" type="submit">Valider</button>
-    </form>
-    <p class="message" id="msgReponse" role="status" aria-live="polite"></p>
-    <button class="lien-discret" id="btnIndice2" type="button">Un indice ?</button>
-    <div class="indices" id="indices2"></div>
   </section>
 
   <!-- ============ DÉVERROUILLÉ ============ -->
@@ -195,12 +175,12 @@ footer{text-align:center;margin:28px 0 0;font:500 12px/1.5 var(--texte);color:#b
       <li>
         <h3>Décompresse-le</h3>
         <p>Ouvre le dossier <b>Téléchargements</b> (dans le Finder, ou la petite flèche en haut à droite de Safari).
-          Double-clique sur <b>Golden Hour.zip</b> : le jeu <b>Golden Hour</b> apparaît à côté.</p>
-        <div class="astuce">Safari l'a peut-être déjà décompressé tout seul : si tu vois directement <b>Golden Hour</b>, passe à l'étape suivante.</div>
+          Double-clique sur <b>GTA VIII.zip</b> : le jeu <b>GTA VIII</b> apparaît à côté.</p>
+        <div class="astuce">Safari l'a peut-être déjà décompressé tout seul : si tu vois directement <b>GTA VIII</b>, passe à l'étape suivante.</div>
       </li>
       <li>
         <h3>Glisse-le dans Applications</h3>
-        <p>Ouvre une deuxième fenêtre du Finder sur <b>Applications</b>, puis glisse l'icône <b>Golden Hour</b> dedans.</p>
+        <p>Ouvre une deuxième fenêtre du Finder sur <b>Applications</b>, puis glisse l'icône <b>GTA VIII</b> dedans.</p>
         <svg class="schema" viewBox="0 0 520 210" role="img" aria-label="Schéma : glisser l'application dans le dossier Applications">
           <rect x="1" y="1" width="518" height="208" rx="14" fill="#fff7e8"/>
           <rect x="1" y="1" width="518" height="30" rx="14" fill="#e9dccb"/><rect x="1" y="18" width="518" height="13" fill="#e9dccb"/>
@@ -209,7 +189,7 @@ footer{text-align:center;margin:28px 0 0;font:500 12px/1.5 var(--texte);color:#b
           <g transform="translate(70 58)">
             <rect width="92" height="92" rx="22" fill="#3a1834"/><rect x="4" y="4" width="84" height="84" rx="19" fill="url(#go)"/>
             <text x="46" y="60" text-anchor="middle" font-family="Impact,Arial Black" font-size="34" fill="#3a1834">GTA</text>
-            <text x="46" y="122" text-anchor="middle" font-family="Avenir Next,Arial" font-size="14" font-weight="700" fill="#3a1834">Golden Hour</text>
+            <text x="46" y="122" text-anchor="middle" font-family="Avenir Next,Arial" font-size="14" font-weight="700" fill="#3a1834">GTA VIII</text>
           </g>
           <path d="M190 104 C 250 70, 290 70, 340 100" fill="none" stroke="#f06e5f" stroke-width="5" stroke-dasharray="10 8" stroke-linecap="round"/>
           <path d="M330 86 L344 102 L324 110" fill="none" stroke="#f06e5f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -223,14 +203,14 @@ footer{text-align:center;margin:28px 0 0;font:500 12px/1.5 var(--texte);color:#b
       </li>
       <li>
         <h3>La première fois : clic droit &gt; Ouvrir</h3>
-        <p>Dans <b>Applications</b>, fais un <b>clic droit</b> (ou <span class="kbd">ctrl</span> + clic) sur <b>Golden Hour</b>, choisis <b>Ouvrir</b>,
+        <p>Dans <b>Applications</b>, fais un <b>clic droit</b> (ou <span class="kbd">ctrl</span> + clic) sur <b>GTA VIII</b>, choisis <b>Ouvrir</b>,
           puis clique encore sur <b>Ouvrir</b> dans la fenêtre qui s'affiche.</p>
         <svg class="schema" viewBox="0 0 520 200" role="img" aria-label="Schéma : clic droit sur l'application puis Ouvrir">
           <rect x="1" y="1" width="518" height="198" rx="14" fill="#fff7e8"/>
           <g transform="translate(40 40)">
             <rect width="92" height="92" rx="22" fill="#3a1834"/><rect x="4" y="4" width="84" height="84" rx="19" fill="url(#go)"/>
             <text x="46" y="60" text-anchor="middle" font-family="Impact,Arial Black" font-size="34" fill="#3a1834">GTA</text>
-            <text x="46" y="122" text-anchor="middle" font-family="Avenir Next,Arial" font-size="14" font-weight="700" fill="#3a1834">Golden Hour</text>
+            <text x="46" y="122" text-anchor="middle" font-family="Avenir Next,Arial" font-size="14" font-weight="700" fill="#3a1834">GTA VIII</text>
           </g>
           <path d="M118 96 l0 26 l7-6 l5 11 l5-2 l-5-11 l9-1z" fill="#fff" stroke="#3a1834" stroke-width="2" stroke-linejoin="round"/>
           <g transform="translate(160 28)">
@@ -249,7 +229,7 @@ footer{text-align:center;margin:28px 0 0;font:500 12px/1.5 var(--texte);color:#b
         </svg>
         <div class="astuce"><b>Le Mac refuse quand même</b> (« Apple n'a pas pu confirmer… ») ? Clique sur <b>Terminé</b>, puis :
           menu <b>Pomme</b> &gt; <b>Réglages Système</b> &gt; <b>Confidentialité et sécurité</b>. Descends tout en bas :
-          à côté de « Golden Hour a été bloqué », clique sur <b>Ouvrir quand même</b>, puis tape le mot de passe de ton Mac.</div>
+          à côté de « GTA VIII a été bloqué », clique sur <b>Ouvrir quand même</b>, puis tape le mot de passe de ton Mac.</div>
         <svg class="schema" viewBox="0 0 520 230" role="img" aria-label="Schéma : Réglages Système, Confidentialité et sécurité, Ouvrir quand même">
           <rect x="1" y="1" width="518" height="228" rx="14" fill="#fff7e8"/>
           <rect x="1" y="1" width="150" height="228" rx="14" fill="#efe3d4"/><rect x="138" y="1" width="13" height="228" fill="#efe3d4"/>
@@ -264,13 +244,13 @@ footer{text-align:center;margin:28px 0 0;font:500 12px/1.5 var(--texte);color:#b
           <text x="172" y="72" font-family="Avenir Next,Arial" font-size="13" fill="#9a8a8a">… descends tout en bas …</text>
           <text x="172" y="104" font-family="Avenir Next,Arial" font-size="14" font-weight="700" fill="#3a1834">Sécurité</text>
           <rect x="166" y="116" width="336" height="84" rx="10" fill="#fff" stroke="#ecba52" stroke-width="2"/>
-          <text x="180" y="142" font-family="Avenir Next,Arial" font-size="13" fill="#3a1834">« Golden Hour » a été bloqué pour protéger</text>
+          <text x="180" y="142" font-family="Avenir Next,Arial" font-size="13" fill="#3a1834">« GTA VIII » a été bloqué pour protéger</text>
           <text x="180" y="160" font-family="Avenir Next,Arial" font-size="13" fill="#3a1834">votre Mac.</text>
           <rect x="350" y="164" width="140" height="28" rx="8" fill="#f06e5f"/>
           <text x="420" y="183" text-anchor="middle" font-family="Avenir Next,Arial" font-size="13" font-weight="800" fill="#fff">Ouvrir quand même</text>
           <path d="M470 214 l-10-16" stroke="#f06e5f" stroke-width="4" stroke-linecap="round"/>
         </svg>
-        <p>C'est la seule fois. Ensuite, un double-clic sur <b>Golden Hour</b> suffit (tu peux aussi le trouver dans le Launchpad).</p>
+        <p>C'est la seule fois. Ensuite, un double-clic sur <b>GTA VIII</b> suffit (tu peux aussi le trouver dans le Launchpad).</p>
       </li>
       <li>
         <h3>Connecte la manette Xbox (Bluetooth)</h3>
@@ -315,7 +295,7 @@ footer{text-align:center;margin:28px 0 0;font:500 12px/1.5 var(--texte);color:#b
       </li>
       <li>
         <h3>Joue !</h3>
-        <p>Lance <b>Golden Hour</b> et choisis <b>Nouvelle partie</b>. Le jeu te redemandera le code une dernière fois : tu le connais.
+        <p>Lance <b>GTA VIII</b> et choisis <b>Nouvelle partie</b>. Le jeu te redemandera le code une dernière fois : tu le connais.
           Monte le son : la radio, c'est la moitié du jeu.</p>
         <p>Pour jouer à deux (karting, motocross) : une personne au clavier, l'autre à la manette.</p>
       </li>
@@ -325,7 +305,7 @@ footer{text-align:center;margin:28px 0 0;font:500 12px/1.5 var(--texte);color:#b
       <summary>Ça bloque ? (ouvre ici)</summary>
       <ul>
         <li><b>Rien ne se passe au clic sur « Télécharger »</b> : utilise le lien « Ouvre le jeu dans Google Drive », puis le bouton de téléchargement (la flèche) en haut à droite.</li>
-        <li><b>« Golden Hour est endommagé »</b> ou le Mac refuse toujours : appelle Benjamin. Il décroche plus vite que Nadia.</li>
+        <li><b>« GTA VIII est endommagé »</b> ou le Mac refuse toujours : appelle Benjamin. Il décroche plus vite que Nadia.</li>
         <li><b>La manette ne s'allume pas</b> : vérifie les piles (oui, elle en a).</li>
       </ul>
     </details>
@@ -333,7 +313,7 @@ footer{text-align:center;margin:28px 0 0;font:500 12px/1.5 var(--texte);color:#b
     <p class="fin">Bon jeu, Cupcake. Le meilleur niveau, c'est la suite.<small>— Benjamin</small></p>
   </section>
 
-  <footer>Golden Hour Studio · Édition unique · Noël 2026</footer>
+  <footer>J&amp;B Studio · Édition unique · Noël 2026</footer>
 </main>
 
 <!-- L'animation dorée -->
@@ -351,7 +331,7 @@ footer{text-align:center;margin:28px 0 0;font:500 12px/1.5 var(--texte);color:#b
 <script>
 "use strict";
 // Données chiffrées (AES-GCM, clé dérivée par PBKDF2-SHA-256). Le lien de téléchargement n'est nulle part en clair.
-const DONNEES = {"s": "wwLFUVLL4xYccH0EWz4a8w==", "i": "9p5lfFbUHFnEarzc", "c": "zU1uOpPD4LSZBwgWbAfG9I5xzdWiUJFoGOcmnY5TnqPrWHsE6qGO4CXZ/angBqpSHTi0lIB0BaC4bgzlrMI5wtumRk74byjHrs32ZLR3OwEmAtn89XXgsEcpinFTTaDoflNW5NBlA9GhaSojocJuyWO0+0kCwHQwZIhDYVA66XdaMIx4mJZiRaa87jAq7AkVDBsdMpQAuy3gbVbd5sUSOmq946C9PgreMxb7bxk6dvO4rGgenVR2MU6kHIXXDZDVrS6BXcvUNDE+0wOgo6BV+WZz0vWNvMNBV32WjupJkEKT9hDjt7EXPFmVVktxLSBzyv9hrjmFRzSr+dJPc6MXjkf7Xa6OdvDoMj7FIoS/o55/823eWGYC8iF0HFXfvHF1icUMNlXXAuSKZGU2EROrqbw9hrova+JnJt8eFRnwe0Px4+2PdX3YXw4WzLjd2YZU4lrnACI2wc25LE0RFLlzsvE/c0N+D6owvzLys/nr8yQfKRnFeTQxbrS7ZO+abmdIhQxn7tQDMxCoHeq7EcyyuTF41P2bYdHS/rjIe8jGrbmuvPzatEtsQH8FefF3+m77MyuogefswdGBHSCrWLSyHsVIbtLkg9MpVNwEnyzWxnjyJ92KEvYkLy9JNkd4rTkKepCuU/cWTPbl23pwvIiibewMz+WlLbZWWMjpI5HhpIMZOZt/HZbfRJeR/Oq+v9YoHx49x+S/TpVIa9XfsfB7+x6bpuItkt1ewoaE1UnHjabwo2b1om/J7eKdLoX8T7WMqeqQIJDnwZMFWWmY9L6vUJDaJQunwxEqJStboANtpCPLm9Ma9fL4SH8ZcitNrNaHJWrQIsd62mWNykzls+1VqlmS4cadaCJ8kY8jUMSXS27uDuDGXUIkEsXoykeLHrYvQuHO8s50HsYA6hyXpNTNaE5o+cMnbYcJfeqwsv+jwaLxrA==", "n": 250000};
+const DONNEES = {"s": "kFGrq/pUxTrGbI6uBChzuw==", "i": "6vXPnzd/yV8rCvDn", "c": "gLsO5WTBN5V9DEx/M1dzG8AllMtmcDFCPVp8uE89GpHLOYt/gvilW+5n/m1A8iOZs3t0MtTrtt74AvPlQ0YAfWwuwmfiPRgL3b9xIGIFVZ3JKfNbWzfLt/jzVUMJENsdKk0CzkXAZkRinAPBZA1Bf1zSZllf9z05GyndyoTRjFbfkSjEdvtP174t8uyjUUi4xroWJy1cq007ohZRidPEfbU5AW6FAnR4uL/0KuZCWlo7tg==", "n": 250000};
 const ADRESSE = "benjimilly.github.io/gta8-julie";
 const POIDS = "environ 780 Mo";
 
@@ -371,13 +351,6 @@ const RATES_CODE = [
   "Code faux. Ça me fait penser à Saint-Geoirs. (Rien à voir, mais il fallait le dire.)",
   "Presque ! (Non, pas du tout. Mais on t'aime.)"
 ];
-const RATES_REPONSE = [
-  "Ce n'est pas ça. Dorian Malvaux, lui, prétend connaître la réponse. (Il ment.)",
-  "Non… mais Benjamin trouve ta réponse très mignonne quand même.",
-  "Raté ! Jean-Luc Mélanchon propose de nationaliser cette question.",
-  "Toujours pas. Respire, pense à cette soirée-là."
-];
-
 const $ = (id) => document.getElementById(id);
 const b64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 const enc = new TextEncoder(), dec = new TextDecoder();
@@ -406,7 +379,7 @@ async function ouvrir(motDePasse, bloc, iterations) {
   } catch (e) { return null; }
 }
 
-let couche1 = null, codeTrouve = "", essais1 = 0, essais2 = 0, nIndice1 = 0, nIndice2 = 0;
+let essais1 = 0, nIndice1 = 0;
 
 function secouer(el) { el.classList.remove("secoue"); void el.offsetWidth; el.classList.add("secoue"); }
 function montrerIndice(liste, conteneur, n) {
@@ -460,46 +433,12 @@ $("formCode").addEventListener("submit", async (e) => {
     if (essais1 >= 3 && nIndice1 === 0) { nIndice1 = montrerIndice(INDICES_CODE, $("indices1"), nIndice1); majBoutonIndice($("btnIndice1"), nIndice1, INDICES_CODE.length); }
     return;
   }
-  couche1 = r; codeTrouve = code;
   $("msgCode").textContent = "";
-  $("question").textContent = r.q;
-  $("etape1").classList.add("cache");
-  $("etape2").classList.remove("cache");
-  $("etape2").scrollIntoView({ behavior: "smooth", block: "center" });
-  setTimeout(() => $("reponse").focus(), 350);
+  deverrouiller(r, true);
 });
 $("btnIndice1").addEventListener("click", () => {
   nIndice1 = montrerIndice(INDICES_CODE, $("indices1"), nIndice1);
   majBoutonIndice($("btnIndice1"), nIndice1, INDICES_CODE.length);
-});
-
-// ---------- étape 2 : la question ----------
-$("formReponse").addEventListener("submit", async (e) => {
-  e.preventDefault();
-  if (occupe || !couche1) return;
-  const rep = normaliser($("reponse").value);
-  if (!rep) { $("msgReponse").textContent = "Écris ta réponse d'abord."; return; }
-  occupe = true; $("btnReponse").disabled = true; $("msgReponse").className = "message ok"; $("msgReponse").textContent = "Vérification…";
-  let fin = null;
-  for (const bloc of couche1.r) {
-    fin = await ouvrir("GH2|" + codeTrouve + "|" + rep, bloc, DONNEES.n);
-    if (fin) break;
-  }
-  occupe = false; $("btnReponse").disabled = false;
-  if (!fin) {
-    essais2++;
-    $("msgReponse").className = "message";
-    $("msgReponse").textContent = RATES_REPONSE[(essais2 - 1) % RATES_REPONSE.length];
-    secouer($("reponse"));
-    if (essais2 >= 2 && nIndice2 === 0) { nIndice2 = montrerIndice(couche1.h, $("indices2"), nIndice2); majBoutonIndice($("btnIndice2"), nIndice2, couche1.h.length); }
-    return;
-  }
-  deverrouiller(fin, true);
-});
-$("btnIndice2").addEventListener("click", () => {
-  if (!couche1) return;
-  nIndice2 = montrerIndice(couche1.h, $("indices2"), nIndice2);
-  majBoutonIndice($("btnIndice2"), nIndice2, couche1.h.length);
 });
 
 // ---------- déverrouillé ----------
@@ -532,7 +471,7 @@ function deverrouiller(fin, anime) {
   const mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && !/Macintosh/.test(navigator.userAgent));
   if (mobile) { $("noteMobile").classList.remove("cache"); $("adresseMobile").textContent = ADRESSE; }
   const montrer = () => {
-    $("etape1").classList.add("cache"); $("etape2").classList.add("cache");
+    $("etape1").classList.add("cache");
     $("ouvert").classList.remove("cache");
     window.scrollTo({ top: 0, behavior: anime ? "smooth" : "auto" });
   };
